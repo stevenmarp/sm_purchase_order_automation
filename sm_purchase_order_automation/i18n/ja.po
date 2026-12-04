@@ -1,0 +1,92 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0+e-20250424\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-04 01:05+0000\n"
+"PO-Revision-Date: 2026-12-04 01:05+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: \n"
+
+#. module: sm_purchase_order_automation
+#. odoo-python
+#: code:addons/sm_purchase_order_automation/models/workflow.py:0
+msgid ""
+"Automatic receipt cannot invent lot or serial numbers. Disable automatic "
+"receipt and validate this order manually."
+msgstr "自動入金ではロット番号やシリアル番号を作成できません。自動受け取りを無効にして、この注文を手動で検証してください。"
+
+#. module: sm_purchase_order_automation
+#: model:ir.model,name:sm_purchase_order_automation.model_res_company
+msgid "Companies"
+msgstr "会社"
+
+#. module: sm_purchase_order_automation
+#: model:ir.model,name:sm_purchase_order_automation.model_res_config_settings
+msgid "Config Settings"
+msgstr "構成設定"
+
+#. module: sm_purchase_order_automation
+#: model:ir.model.fields,field_description:sm_purchase_order_automation.field_res_company__sm_purchase_create_bill
+#: model:ir.model.fields,field_description:sm_purchase_order_automation.field_res_config_settings__sm_purchase_create_bill
+#: model_terms:ir.ui.view,arch_db:sm_purchase_order_automation.view_purchase_automation_settings
+msgid "Create Supplier Bill"
+msgstr "サプライヤー請求書を作成する"
+
+#. module: sm_purchase_order_automation
+#: model_terms:ir.ui.view,arch_db:sm_purchase_order_automation.view_purchase_automation_settings
+msgid ""
+"Create a vendor bill after approval when the purchase order has invoiceable "
+"quantities."
+msgstr "発注書に請求可能な数量がある場合は、承認後に仕入先請求書を作成します。"
+
+#. module: sm_purchase_order_automation
+#: model:ir.model.fields,field_description:sm_purchase_order_automation.field_res_company__sm_purchase_done_receipt
+#: model:ir.model.fields,field_description:sm_purchase_order_automation.field_res_config_settings__sm_purchase_done_receipt
+#: model_terms:ir.ui.view,arch_db:sm_purchase_order_automation.view_purchase_automation_settings
+msgid "Is Purchase Delivery Set to Done"
+msgstr "購入の配送は完了に設定されていますか"
+
+#. module: sm_purchase_order_automation
+#: model_terms:ir.ui.view,arch_db:sm_purchase_order_automation.view_purchase_automation_settings
+msgid ""
+"Post draft vendor bills linked to the approved purchase order; set today's "
+"bill date when missing."
+msgstr "承認された発注書にリンクされたベンダー請求書草案を転記します。不足している場合は今日の請求日を設定します。"
+
+#. module: sm_purchase_order_automation
+#: model:ir.model,name:sm_purchase_order_automation.model_purchase_order
+msgid "Purchase Order"
+msgstr "購買オーダ"
+
+#. module: sm_purchase_order_automation
+#: model_terms:ir.ui.view,arch_db:sm_purchase_order_automation.view_purchase_automation_settings
+msgid "Purchase Order Automation"
+msgstr "発注書の自動化"
+
+#. module: sm_purchase_order_automation
+#: model_terms:ir.ui.view,arch_db:sm_purchase_order_automation.view_purchase_automation_settings
+msgid ""
+"Receive the full ordered quantity for untracked incoming receipts. Tracked "
+"products and interactive validations require manual handling."
+msgstr "追跡されていない受領書については、注文した全数量を受け取ります。追跡された製品とインタラクティブな検証には手動による処理が必要です。"
+
+#. module: sm_purchase_order_automation
+#. odoo-python
+#: code:addons/sm_purchase_order_automation/models/workflow.py:0
+msgid ""
+"This receipt requires an interactive validation step. Disable automatic "
+"receipt and validate it manually."
+msgstr "この領収書には対話型の検証手順が必要です。自動受信を無効にし、手動で検証します。"
+
+#. module: sm_purchase_order_automation
+#: model:ir.model.fields,field_description:sm_purchase_order_automation.field_res_company__sm_purchase_post_bill
+#: model:ir.model.fields,field_description:sm_purchase_order_automation.field_res_config_settings__sm_purchase_post_bill
+#: model_terms:ir.ui.view,arch_db:sm_purchase_order_automation.view_purchase_automation_settings
+msgid "Validate Supplier Bills"
+msgstr "サプライヤーの請求書を検証する"

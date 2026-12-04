@@ -1,0 +1,101 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0+e-20250424\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-04 01:05+0000\n"
+"PO-Revision-Date: 2026-12-04 01:05+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: th\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: \n"
+
+#. module: sm_purchase_order_automation
+#. odoo-python
+#: code:addons/sm_purchase_order_automation/models/workflow.py:0
+msgid ""
+"Automatic receipt cannot invent lot or serial numbers. Disable automatic "
+"receipt and validate this order manually."
+msgstr ""
+"การรับสินค้าอัตโนมัติไม่สามารถประดิษฐ์ล็อตหรือหมายเลขซีเรียลได้ "
+"ปิดใช้งานการรับอัตโนมัติและตรวจสอบคำสั่งซื้อนี้ด้วยตนเอง"
+
+#. module: sm_purchase_order_automation
+#: model:ir.model,name:sm_purchase_order_automation.model_res_company
+msgid "Companies"
+msgstr "บริษัท"
+
+#. module: sm_purchase_order_automation
+#: model:ir.model,name:sm_purchase_order_automation.model_res_config_settings
+msgid "Config Settings"
+msgstr "ตั้งค่าการกำหนดค่า"
+
+#. module: sm_purchase_order_automation
+#: model:ir.model.fields,field_description:sm_purchase_order_automation.field_res_company__sm_purchase_create_bill
+#: model:ir.model.fields,field_description:sm_purchase_order_automation.field_res_config_settings__sm_purchase_create_bill
+#: model_terms:ir.ui.view,arch_db:sm_purchase_order_automation.view_purchase_automation_settings
+msgid "Create Supplier Bill"
+msgstr "สร้างบิลซัพพลายเออร์"
+
+#. module: sm_purchase_order_automation
+#: model_terms:ir.ui.view,arch_db:sm_purchase_order_automation.view_purchase_automation_settings
+msgid ""
+"Create a vendor bill after approval when the purchase order has invoiceable "
+"quantities."
+msgstr ""
+"สร้างใบเรียกเก็บเงินของผู้จัดจำหน่ายหลังจากการอนุมัติเมื่อใบสั่งซื้อมีปริมาณที่สามารถออกใบแจ้งหนี้ได้"
+
+#. module: sm_purchase_order_automation
+#: model:ir.model.fields,field_description:sm_purchase_order_automation.field_res_company__sm_purchase_done_receipt
+#: model:ir.model.fields,field_description:sm_purchase_order_automation.field_res_config_settings__sm_purchase_done_receipt
+#: model_terms:ir.ui.view,arch_db:sm_purchase_order_automation.view_purchase_automation_settings
+msgid "Is Purchase Delivery Set to Done"
+msgstr "ตั้งค่าการจัดส่งการจัดซื้อเสร็จสิ้นแล้ว"
+
+#. module: sm_purchase_order_automation
+#: model_terms:ir.ui.view,arch_db:sm_purchase_order_automation.view_purchase_automation_settings
+msgid ""
+"Post draft vendor bills linked to the approved purchase order; set today's "
+"bill date when missing."
+msgstr ""
+"ผ่านรายการร่างใบเรียกเก็บเงินของผู้ขายที่เชื่อมโยงกับใบสั่งซื้อที่ได้รับอนุมัติ"
+" กำหนดวันที่เรียกเก็บเงินของวันนี้เมื่อหายไป"
+
+#. module: sm_purchase_order_automation
+#: model:ir.model,name:sm_purchase_order_automation.model_purchase_order
+msgid "Purchase Order"
+msgstr "คำสั่งซื้อ"
+
+#. module: sm_purchase_order_automation
+#: model_terms:ir.ui.view,arch_db:sm_purchase_order_automation.view_purchase_automation_settings
+msgid "Purchase Order Automation"
+msgstr "ระบบสั่งซื้ออัตโนมัติ"
+
+#. module: sm_purchase_order_automation
+#: model_terms:ir.ui.view,arch_db:sm_purchase_order_automation.view_purchase_automation_settings
+msgid ""
+"Receive the full ordered quantity for untracked incoming receipts. Tracked "
+"products and interactive validations require manual handling."
+msgstr ""
+"รับปริมาณการสั่งซื้อทั้งหมดสำหรับใบเสร็จรับเงินขาเข้าที่ไม่ได้ติดตาม "
+"ผลิตภัณฑ์ที่ติดตามและการตรวจสอบเชิงโต้ตอบจำเป็นต้องมีการจัดการด้วยตนเอง"
+
+#. module: sm_purchase_order_automation
+#. odoo-python
+#: code:addons/sm_purchase_order_automation/models/workflow.py:0
+msgid ""
+"This receipt requires an interactive validation step. Disable automatic "
+"receipt and validate it manually."
+msgstr ""
+"ใบเสร็จรับเงินนี้ต้องมีขั้นตอนการตรวจสอบเชิงโต้ตอบ "
+"ปิดใช้งานการรับอัตโนมัติและตรวจสอบด้วยตนเอง"
+
+#. module: sm_purchase_order_automation
+#: model:ir.model.fields,field_description:sm_purchase_order_automation.field_res_company__sm_purchase_post_bill
+#: model:ir.model.fields,field_description:sm_purchase_order_automation.field_res_config_settings__sm_purchase_post_bill
+#: model_terms:ir.ui.view,arch_db:sm_purchase_order_automation.view_purchase_automation_settings
+msgid "Validate Supplier Bills"
+msgstr "ตรวจสอบใบเรียกเก็บเงินของซัพพลายเออร์"

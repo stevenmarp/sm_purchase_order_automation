@@ -1,0 +1,102 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0+e-20250424\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-04 01:05+0000\n"
+"PO-Revision-Date: 2026-12-04 01:05+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: \n"
+
+#. module: sm_purchase_order_automation
+#. odoo-python
+#: code:addons/sm_purchase_order_automation/models/workflow.py:0
+msgid ""
+"Automatic receipt cannot invent lot or serial numbers. Disable automatic "
+"receipt and validate this order manually."
+msgstr ""
+"Otomatik makbuz parti veya seri numaralarını icat edemez. Otomatik alımı "
+"devre dışı bırakın ve bu siparişi manuel olarak doğrulayın."
+
+#. module: sm_purchase_order_automation
+#: model:ir.model,name:sm_purchase_order_automation.model_res_company
+msgid "Companies"
+msgstr "Şirketler"
+
+#. module: sm_purchase_order_automation
+#: model:ir.model,name:sm_purchase_order_automation.model_res_config_settings
+msgid "Config Settings"
+msgstr "Yapılandırma Ayarları"
+
+#. module: sm_purchase_order_automation
+#: model:ir.model.fields,field_description:sm_purchase_order_automation.field_res_company__sm_purchase_create_bill
+#: model:ir.model.fields,field_description:sm_purchase_order_automation.field_res_config_settings__sm_purchase_create_bill
+#: model_terms:ir.ui.view,arch_db:sm_purchase_order_automation.view_purchase_automation_settings
+msgid "Create Supplier Bill"
+msgstr "Tedarikçi Faturası Oluştur"
+
+#. module: sm_purchase_order_automation
+#: model_terms:ir.ui.view,arch_db:sm_purchase_order_automation.view_purchase_automation_settings
+msgid ""
+"Create a vendor bill after approval when the purchase order has invoiceable "
+"quantities."
+msgstr ""
+"Satınalma siparişi faturalandırılabilir miktarlara sahip olduğunda onaydan "
+"sonra bir satıcı faturası oluşturun."
+
+#. module: sm_purchase_order_automation
+#: model:ir.model.fields,field_description:sm_purchase_order_automation.field_res_company__sm_purchase_done_receipt
+#: model:ir.model.fields,field_description:sm_purchase_order_automation.field_res_config_settings__sm_purchase_done_receipt
+#: model_terms:ir.ui.view,arch_db:sm_purchase_order_automation.view_purchase_automation_settings
+msgid "Is Purchase Delivery Set to Done"
+msgstr "Satın Alma Teslimatı Tamamlandı Olarak Ayarlandı mı"
+
+#. module: sm_purchase_order_automation
+#: model_terms:ir.ui.view,arch_db:sm_purchase_order_automation.view_purchase_automation_settings
+msgid ""
+"Post draft vendor bills linked to the approved purchase order; set today's "
+"bill date when missing."
+msgstr ""
+"Onaylanan satın alma siparişine bağlı satıcı faturalarının taslağını "
+"yayınlayın; Eksik olduğunda bugünün fatura tarihini ayarlayın."
+
+#. module: sm_purchase_order_automation
+#: model:ir.model,name:sm_purchase_order_automation.model_purchase_order
+msgid "Purchase Order"
+msgstr "Satınalma Siparişi"
+
+#. module: sm_purchase_order_automation
+#: model_terms:ir.ui.view,arch_db:sm_purchase_order_automation.view_purchase_automation_settings
+msgid "Purchase Order Automation"
+msgstr "Satınalma Siparişi Otomasyonu"
+
+#. module: sm_purchase_order_automation
+#: model_terms:ir.ui.view,arch_db:sm_purchase_order_automation.view_purchase_automation_settings
+msgid ""
+"Receive the full ordered quantity for untracked incoming receipts. Tracked "
+"products and interactive validations require manual handling."
+msgstr ""
+"Takip edilmeyen gelen girişler için sipariş edilen miktarın tamamını alın. "
+"Takip edilen ürünler ve etkileşimli doğrulamalar manuel işlem gerektirir."
+
+#. module: sm_purchase_order_automation
+#. odoo-python
+#: code:addons/sm_purchase_order_automation/models/workflow.py:0
+msgid ""
+"This receipt requires an interactive validation step. Disable automatic "
+"receipt and validate it manually."
+msgstr ""
+"Bu makbuz etkileşimli bir doğrulama adımı gerektirir. Otomatik makbuzu devre"
+" dışı bırakın ve manuel olarak doğrulayın."
+
+#. module: sm_purchase_order_automation
+#: model:ir.model.fields,field_description:sm_purchase_order_automation.field_res_company__sm_purchase_post_bill
+#: model:ir.model.fields,field_description:sm_purchase_order_automation.field_res_config_settings__sm_purchase_post_bill
+#: model_terms:ir.ui.view,arch_db:sm_purchase_order_automation.view_purchase_automation_settings
+msgid "Validate Supplier Bills"
+msgstr "Tedarikçi Faturalarını Doğrulayın"

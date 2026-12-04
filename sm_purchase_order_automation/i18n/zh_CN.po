@@ -1,0 +1,92 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0+e-20250424\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-04 01:05+0000\n"
+"PO-Revision-Date: 2026-12-04 01:05+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: \n"
+
+#. module: sm_purchase_order_automation
+#. odoo-python
+#: code:addons/sm_purchase_order_automation/models/workflow.py:0
+msgid ""
+"Automatic receipt cannot invent lot or serial numbers. Disable automatic "
+"receipt and validate this order manually."
+msgstr "自动收据不能发明批号或序列号。禁用自动收货并手动验证此订单。"
+
+#. module: sm_purchase_order_automation
+#: model:ir.model,name:sm_purchase_order_automation.model_res_company
+msgid "Companies"
+msgstr "公司"
+
+#. module: sm_purchase_order_automation
+#: model:ir.model,name:sm_purchase_order_automation.model_res_config_settings
+msgid "Config Settings"
+msgstr "配置设置"
+
+#. module: sm_purchase_order_automation
+#: model:ir.model.fields,field_description:sm_purchase_order_automation.field_res_company__sm_purchase_create_bill
+#: model:ir.model.fields,field_description:sm_purchase_order_automation.field_res_config_settings__sm_purchase_create_bill
+#: model_terms:ir.ui.view,arch_db:sm_purchase_order_automation.view_purchase_automation_settings
+msgid "Create Supplier Bill"
+msgstr "创建供应商账单"
+
+#. module: sm_purchase_order_automation
+#: model_terms:ir.ui.view,arch_db:sm_purchase_order_automation.view_purchase_automation_settings
+msgid ""
+"Create a vendor bill after approval when the purchase order has invoiceable "
+"quantities."
+msgstr "当采购订单具有可开票数量时，在批准后创建供应商账单。"
+
+#. module: sm_purchase_order_automation
+#: model:ir.model.fields,field_description:sm_purchase_order_automation.field_res_company__sm_purchase_done_receipt
+#: model:ir.model.fields,field_description:sm_purchase_order_automation.field_res_config_settings__sm_purchase_done_receipt
+#: model_terms:ir.ui.view,arch_db:sm_purchase_order_automation.view_purchase_automation_settings
+msgid "Is Purchase Delivery Set to Done"
+msgstr "采购交付是否已完成"
+
+#. module: sm_purchase_order_automation
+#: model_terms:ir.ui.view,arch_db:sm_purchase_order_automation.view_purchase_automation_settings
+msgid ""
+"Post draft vendor bills linked to the approved purchase order; set today's "
+"bill date when missing."
+msgstr "过帐草稿供应商账单链接到已批准的采购订单；丢失时设置今天的帐单日期。"
+
+#. module: sm_purchase_order_automation
+#: model:ir.model,name:sm_purchase_order_automation.model_purchase_order
+msgid "Purchase Order"
+msgstr "采购订单"
+
+#. module: sm_purchase_order_automation
+#: model_terms:ir.ui.view,arch_db:sm_purchase_order_automation.view_purchase_automation_settings
+msgid "Purchase Order Automation"
+msgstr "采购订单自动化"
+
+#. module: sm_purchase_order_automation
+#: model_terms:ir.ui.view,arch_db:sm_purchase_order_automation.view_purchase_automation_settings
+msgid ""
+"Receive the full ordered quantity for untracked incoming receipts. Tracked "
+"products and interactive validations require manual handling."
+msgstr "接收未跟踪收货的完整订购数量。跟踪的产品和交互式验证需要手动处理。"
+
+#. module: sm_purchase_order_automation
+#. odoo-python
+#: code:addons/sm_purchase_order_automation/models/workflow.py:0
+msgid ""
+"This receipt requires an interactive validation step. Disable automatic "
+"receipt and validate it manually."
+msgstr "此收据需要交互式验证步骤。禁用自动收据并手动验证。"
+
+#. module: sm_purchase_order_automation
+#: model:ir.model.fields,field_description:sm_purchase_order_automation.field_res_company__sm_purchase_post_bill
+#: model:ir.model.fields,field_description:sm_purchase_order_automation.field_res_config_settings__sm_purchase_post_bill
+#: model_terms:ir.ui.view,arch_db:sm_purchase_order_automation.view_purchase_automation_settings
+msgid "Validate Supplier Bills"
+msgstr "验证供应商账单"

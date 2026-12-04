@@ -1,0 +1,118 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-04 01:04+0000\n"
+"PO-Revision-Date: 2026-12-04 01:04+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: \n"
+
+#. module: sm_purchase_order_automation
+#. odoo-python
+#: code:addons/sm_purchase_order_automation/models/workflow.py:0
+msgid ""
+"Automatic receipt cannot invent lot or serial numbers. Disable automatic "
+"receipt and validate this order manually."
+msgstr ""
+"O recebimento automático não pode inventar números de lote ou de série. "
+"Desative o recebimento automático e valide este pedido manualmente."
+
+#. module: sm_purchase_order_automation
+#: model:ir.model,name:sm_purchase_order_automation.model_res_company
+msgid "Company"
+msgstr "Empresa"
+
+#. module: sm_purchase_order_automation
+#: model:ir.model,name:sm_purchase_order_automation.model_res_config_settings
+msgid "Config Settings"
+msgstr "Configurações"
+
+#. module: sm_purchase_order_automation
+#: model:ir.model.fields,field_description:sm_purchase_order_automation.field_res_company__sm_purchase_create_bill
+#: model:ir.model.fields,field_description:sm_purchase_order_automation.field_res_config_settings__sm_purchase_create_bill
+#: model_terms:ir.ui.view,arch_db:sm_purchase_order_automation.view_purchase_automation_settings
+msgid "Create Supplier Bill"
+msgstr "Criar fatura do fornecedor"
+
+#. module: sm_purchase_order_automation
+#: model_terms:ir.ui.view,arch_db:sm_purchase_order_automation.view_purchase_automation_settings
+msgid ""
+"Create a vendor bill after approval when the purchase order has invoiceable "
+"quantities."
+msgstr ""
+"Crie uma fatura do fornecedor após a aprovação quando o pedido de compra "
+"tiver quantidades faturáveis."
+
+#. module: sm_purchase_order_automation
+#: model:ir.model.fields,field_description:sm_purchase_order_automation.field_purchase_order__display_name
+#: model:ir.model.fields,field_description:sm_purchase_order_automation.field_res_company__display_name
+#: model:ir.model.fields,field_description:sm_purchase_order_automation.field_res_config_settings__display_name
+msgid "Display Name"
+msgstr "Nome exibido"
+
+#. module: sm_purchase_order_automation
+#: model:ir.model.fields,field_description:sm_purchase_order_automation.field_purchase_order__id
+#: model:ir.model.fields,field_description:sm_purchase_order_automation.field_res_company__id
+#: model:ir.model.fields,field_description:sm_purchase_order_automation.field_res_config_settings__id
+msgid "ID"
+msgstr "ID"
+
+#. module: sm_purchase_order_automation
+#: model:ir.model.fields,field_description:sm_purchase_order_automation.field_res_company__sm_purchase_done_receipt
+#: model:ir.model.fields,field_description:sm_purchase_order_automation.field_res_config_settings__sm_purchase_done_receipt
+#: model_terms:ir.ui.view,arch_db:sm_purchase_order_automation.view_purchase_automation_settings
+msgid "Is Purchase Delivery Set to Done"
+msgstr "A entrega da compra está definida como concluída"
+
+#. module: sm_purchase_order_automation
+#: model_terms:ir.ui.view,arch_db:sm_purchase_order_automation.view_purchase_automation_settings
+msgid ""
+"Post draft vendor bills linked to the approved purchase order; set today's "
+"bill date when missing."
+msgstr ""
+"Lançar faturas de fornecedores vinculadas ao pedido de compra aprovado; "
+"definir a data da fatura de hoje quando faltar."
+
+#. module: sm_purchase_order_automation
+#: model:ir.model,name:sm_purchase_order_automation.model_purchase_order
+msgid "Purchase Order"
+msgstr "Pedido de compra"
+
+#. module: sm_purchase_order_automation
+#: model:ir.module.module,shortdesc:base.module_sm_purchase_order_automation
+#: model:ir.module.module,summary:base.module_sm_purchase_order_automation
+#: model_terms:ir.ui.view,arch_db:sm_purchase_order_automation.view_purchase_automation_settings
+msgid "Purchase Order Automation"
+msgstr "Automação de pedidos de compra"
+
+#. module: sm_purchase_order_automation
+#: model_terms:ir.ui.view,arch_db:sm_purchase_order_automation.view_purchase_automation_settings
+msgid ""
+"Receive the full ordered quantity for untracked incoming receipts. Tracked "
+"products and interactive validations require manual handling."
+msgstr ""
+"Receba a quantidade total solicitada para recebimentos não rastreados. "
+"Produtos rastreados e validações interativas exigem manuseio manual."
+
+#. module: sm_purchase_order_automation
+#. odoo-python
+#: code:addons/sm_purchase_order_automation/models/workflow.py:0
+msgid ""
+"This receipt requires an interactive validation step. Disable automatic "
+"receipt and validate it manually."
+msgstr ""
+"Este recibo requer uma etapa de validação interativa. Desative o recebimento"
+" automático e valide-o manualmente."
+
+#. module: sm_purchase_order_automation
+#: model:ir.model.fields,field_description:sm_purchase_order_automation.field_res_company__sm_purchase_post_bill
+#: model:ir.model.fields,field_description:sm_purchase_order_automation.field_res_config_settings__sm_purchase_post_bill
+#: model_terms:ir.ui.view,arch_db:sm_purchase_order_automation.view_purchase_automation_settings
+msgid "Validate Supplier Bills"
+msgstr "Validar faturas de fornecedores"
